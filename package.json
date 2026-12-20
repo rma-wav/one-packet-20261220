@@ -1,0 +1,1 @@
+{"description":"One-sentence instant-noodle upgrade for the make.fun bounty u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.","engines":{"node":">=22"},"license":"MIT","name":"one-packet-20261220","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
